@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XSS Protection Demo</title>
+</head>
+<body>
+    <h1>Security Check</h1>
+    <p>Welcome, <strong>{{ user_input }}</strong>!</p>
+
+    <hr>
+    <p>Try to change the URL parameter: <code>?name=&lt;script&gt;alert('XSS')&lt;/script&gt;</code></p>
+    <p><a href="{% url 'register' %}">Go to Registration</a></p>
+</body>
+</html>
